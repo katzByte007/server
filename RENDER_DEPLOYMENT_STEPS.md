@@ -205,7 +205,7 @@ Once deployment finishes (green checkmark ✅), your dashboard shows:
 │                                              │
 │ zoom-clone-signaling                         │
 │                                              │
-│ https://server-port-namt.onrender.com    │
+│ https://server-port-1-u9hs.onrender.com    │
 │ └─ COPY THIS URL                             │
 │                                              │
 │ Last deployed: Just now                      │
@@ -217,7 +217,7 @@ Once deployment finishes (green checkmark ✅), your dashboard shows:
 
 **YOUR DEPLOYED URL IS:** 
 ```
-https://server-port-namt.onrender.com
+https://server-port-1-u9hs.onrender.com
 ```
 
 (Your actual URL might be slightly different, but follow same pattern)
@@ -258,7 +258,7 @@ Connected clients: 0
 
 Once you see the green ✅ status with URL like:
 ```
-https://server-port-namt.onrender.com
+https://server-port-1-u9hs.onrender.com
 ```
 
 **Copy this URL and use it in:**
@@ -266,13 +266,13 @@ https://server-port-namt.onrender.com
 ### Android App Update:
 ```kotlin
 // SignalingConfig.kt
-const val DEFAULT_SERVER_URL = "https://server-port-namt.onrender.com"
+const val DEFAULT_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
 ```
 
 ### Streamlit Update:
 ```python
 # streamlit_app.py
-DEPLOYED_SERVER_URL = "https://server-port-namt.onrender.com"
+DEPLOYED_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
 ```
 
 ---
@@ -294,7 +294,7 @@ DEPLOYED_SERVER_URL = "https://server-port-namt.onrender.com"
 - **Scroll:** URL might be below the fold
 - **Click:** "Open" button to test
 
-### Issue: "https://server-port-namt.onrender.com" shows 404
+### Issue: "https://server-port-1-u9hs.onrender.com" shows 404
 - **Wait:** Free tier might sleep after 15 mins inactivity
 - **Solution:** Refresh page (it will wake up in 30 seconds)
 - **Check:** Logs to confirm server started
@@ -310,7 +310,7 @@ DEPLOYED_SERVER_URL = "https://server-port-namt.onrender.com"
 - [ ] Start command: `node server.js`
 - [ ] Instance type: `Free`
 - [ ] Web Service created (green checkmark ✅)
-- [ ] Deployed URL copied (e.g., `https://server-port-namt.onrender.com`)
+- [ ] Deployed URL copied (e.g., `https://server-port-1-u9hs.onrender.com`)
 - [ ] Clicked `[Open]` and saw app load
 - [ ] Logged show: `Signaling server listening on port 3000`
 

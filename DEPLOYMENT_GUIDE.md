@@ -42,7 +42,7 @@
 
 5. **Get your Deployed URL:**
    - Copy the URL shown on the Render dashboard
-   - Example: `https://server-port-namt.onrender.com`
+   - Example: `https://server-port-1-u9hs.onrender.com`
    - **SAVE THIS URL** - you'll need it for Android and Streamlit
 
 ### Step 1.3: Verify Deployment
@@ -63,18 +63,18 @@
 2. **Replace the URL (replace `YOUR_DEPLOYED_URL` with your Render URL):**
    ```kotlin
    object SignalingConfig {
-       const val DEFAULT_SERVER_URL = "https://server-port-namt.onrender.com"  // ← Update this
+       const val DEFAULT_SERVER_URL = "https://server-port-1-u9hs.onrender.com"  // ← Update this
        const val DEFAULT_ROOM_ID = "ar-session"
    }
    ```
 
 3. **Example - if your Render URL is:**
    ```
-   https://my-awesome-server.onrender.com
+   https://server-port-1-u9hs.onrender.com
    ```
    **Then use:**
    ```kotlin
-   const val DEFAULT_SERVER_URL = "https://my-awesome-server.onrender.com"
+   const val DEFAULT_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
    ```
 
 ### Step 2.2: Rebuild Android App
@@ -109,7 +109,7 @@ if "room_id" not in st.session_state:
     st.session_state.room_id = "ar-session"
 
 # ===== REPLACE THIS WITH YOUR DEPLOYED SERVER URL =====
-DEPLOYED_SERVER_URL = "https://server-port-namt.onrender.com"
+DEPLOYED_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
 # ======================================================
 
 # Title
@@ -208,7 +208,7 @@ Update `DEPLOYED_SERVER_URL` in this file when you deploy to a new server.
 2. **Tap "Assistant"** (or "Engineer" if you prefer)
 3. **In the Join Activity screen:**
    - Server URL field should auto-populate with the deployed server URL
-    - If not, clear it and paste: `https://server-port-namt.onrender.com` (replace with your URL)
+    - If not, clear it and paste: `https://server-port-1-u9hs.onrender.com` (replace with your URL)
    - Room ID: Use default `ar-session` or enter your custom room name
 4. **Tap "Join Session"**
 5. **Allow permissions** when prompted (camera, microphone, etc.)
@@ -267,7 +267,7 @@ Your system architecture is now:
 ```
 Phone 1 (Assistant) ─┐
                       ├─→ [Deployed Node.js Server on Render] ←─ Streamlit Web UI
-Phone 2 (Engineer)   ─┘      (https://server-port-namt.onrender.com)
+Phone 2 (Engineer)   ─┘      (https://server-port-1-u9hs.onrender.com)
 ```
 
 - **Node.js Server:** Manages room signaling and WebRTC negotiation

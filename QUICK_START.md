@@ -28,7 +28,7 @@ git push origin main
 6. Click **"Create Web Service"** and wait 2-3 minutes
 
 ### 1.3 Get your server URL
-- Render dashboard shows your URL (e.g., `https://server-port-namt.onrender.com`)
+- Render dashboard shows your URL (e.g., `https://server-port-1-u9hs.onrender.com`)
 - **SAVE THIS URL** ← You'll need it below
 
 ---
@@ -40,7 +40,7 @@ File: `C:\Users\meghana.v\AndroidStudioProjects\extracted\ARAssistant\app\src\ma
 
 Replace:
 ```kotlin
-const val DEFAULT_SERVER_URL = "https://server-port-namt.onrender.com"
+const val DEFAULT_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
 ```
 
 With your actual Render URL (from Phase 1.3).
@@ -57,7 +57,7 @@ File: `d:\Computervision\Zoom-Clone-With-WebRTC\streamlit_app.py`
 
 Replace line 14:
 ```python
-DEPLOYED_SERVER_URL = "https://server-port-namt.onrender.com"
+DEPLOYED_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
 ```
 
 With your actual Render URL.

@@ -12,8 +12,8 @@ if "room_id" not in st.session_state:
     st.session_state.room_id = "ar-session"
 
 # ===== REPLACE THIS WITH YOUR DEPLOYED SERVER URL =====
-DEPLOYED_SERVER_URL = "https://server-port-1-xjgk.onrender.com/fe76de4b-0774-4fa3-927c-98f01764ba02"
-# ======================================================
+DEPLOYED_SERVER_URL = "https://server-port-1-u9hs.onrender.com"
+# =======================================================
 
 # Title
 st.title("🎥 WebRTC Zoom Clone - Connection Control")
